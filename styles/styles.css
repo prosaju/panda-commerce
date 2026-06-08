@@ -29,6 +29,33 @@ nav{
     padding: 15px 0;
 }
 
+.product-li{
+    position: relative;
+}
+
+.dropdown-nav-item{
+    position: absolute;
+    top: 30%;
+    left: -35px;
+    list-style: none;
+    background-color: whitesmoke;
+    width: 130px;
+    padding: 20px;
+    border-radius: 0 0 10px 10px;
+    visibility: hidden;
+    text-align: center;
+}
+
+.product-li:hover .dropdown-nav-item{
+    visibility: visible;
+    top: 100%;
+    transition: 0.5s;
+}
+
+.dropdown-nav-item li{
+    margin: 10px 0;
+}
+
 .search-parent{
     position: relative;
 }
